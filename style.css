@@ -1,0 +1,45 @@
+#flexContainer{
+    display: flex;
+    flex-direction: row;
+    border: 2px solid #333;
+    height: 100px;
+    width: 80%;
+    margin: 20px auto;
+    justify-content: center;
+    align-items: center;
+}
+
+.box{
+    width: 50px;
+    height: 50px;
+    background-color: rgb(0, 255, 251);
+    margin: 10px;
+    text-align: center;
+    line-height: 50ox;
+    font-weight: bold;
+}
+
+.controls{
+    text-align: center;
+    margin: 20px;
+
+}
+
+button{
+    margin: 5px;
+    padding: 10px;
+    background-color: #ff6969;
+    color: #ffffff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 19px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover{
+    background-color: #951b1b;
+    transform: scale(1.05);
+}
+
